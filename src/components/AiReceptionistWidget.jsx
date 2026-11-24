@@ -34,7 +34,12 @@ export default function AiReceptionistWidget() {
 
   // AI Logic to respond intelligently in Hindi & English
   const generateAiReply = async (userText) => {
-    const text = userText.toLowerCase();
+    const text = userText.toLowerCase().trim();
+
+    // 0. Greetings (Hi, Hello, Hey, Namaste)
+    if (text === 'hi' || text === 'hello' || text === 'hey' || text.startsWith('hi ') || text.startsWith('hello ') || text.includes('namaste') || text.includes('kaise')) {
+      return `Namaste! 🙏 Welcome to AuraDent Studio (Inderlok, Delhi).\n\nMain clinic ka 24/7 AI Dental Receptionist hoon. Main aapki kya madad kar sakta hoon?\n\n1. ⏰ Night Clinic Timings (9 PM - 6 AM)\n2. 💎 Prices & 30% Grand Opening Discount\n3. 📍 Inderlok Metro Directions\n4. 📅 Instant VIP Appointment Booking\n\nAap apna sawal poochh sakte hain ya direct appointment book kar sakte hain!`;
+    }
 
     // 1. Timing inquiry
     if (text.includes('time') || text.includes('timing') || text.includes('kab') || text.includes('open') || text.includes('khula') || text.includes('hours')) {
