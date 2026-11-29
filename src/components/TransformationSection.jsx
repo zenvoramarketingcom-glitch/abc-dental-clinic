@@ -27,7 +27,7 @@ export default function TransformationSection() {
         {/* Clinical Statistics Cards */}
         <div className="mt-14 grid grid-cols-2 lg:grid-cols-4 gap-4 max-w-5xl mx-auto text-center">
           <div className="p-4 rounded-2xl bg-white border border-slate-200/80 shadow-sm">
-            <span className="text-2xl sm:text-3xl font-black text-sky-600">8 Shades</span>
+            <span className="text-2xl sm:text-3xl font-black text-sky-600">10 Shades</span>
             <span className="block text-xs font-semibold text-slate-700 mt-1">Average Whitening Lift</span>
           </div>
           <div className="p-4 rounded-2xl bg-white border border-slate-200/80 shadow-sm">

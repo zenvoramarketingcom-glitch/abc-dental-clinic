@@ -50,13 +50,13 @@ export const SERVICES = [
     id: "whitening",
     title: "Laser Teeth Whitening",
     category: "Cosmetics",
-    shortDesc: "Gentle cold-light laser system lifting deep coffee, tea, and tobacco stains by 6-8 shades.",
+    shortDesc: "Gentle cold-light laser system lifting deep coffee, tea, and tobacco stains by up to 10 shades.",
     longDesc: "Medical-grade hydrogen peroxide activated by targeted blue laser wavelength safely oxidizes yellow stains without eroding protective enamel or causing prolonged sensitivity.",
     time: "45 mins",
     price: "₹4,999*",
     icon: "Sun",
     popular: true,
-    features: ["Up to 8 Shades Whiter", "Zero Enamel Harm", "Includes Desensitizing Therapy", "Instant Red Carpet Results"]
+    features: ["Up to 10 Shades Whiter", "Zero Enamel Harm", "Includes Desensitizing Therapy", "Instant Red Carpet Results"]
   },
   {
     id: "rct",
@@ -174,7 +174,7 @@ export const BEFORE_AFTER_CASES = [
     patient: "Aman K., Model & Anchor (Delhi)",
     beforeImg: "https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?auto=format&fit=crop&w=800&q=80",
     afterImg: "https://images.unsplash.com/photo-1606811841689-23dfddce3e95?auto=format&fit=crop&w=800&q=80",
-    details: "Severe tea/coffee discoloration cleared in 1 single 45-min cold laser session. 8 shades brighter."
+    details: "Severe tea/coffee discoloration cleared in 1 single 45-min cold laser session. 10 shades brighter."
   },
   {
     title: "Discreet Clear Aligner Correction",
